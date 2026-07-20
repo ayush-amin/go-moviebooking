@@ -4,9 +4,9 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/apk471/go-boilerplate/internal/server"
-	"github.com/apk471/go-boilerplate/internal/service"
-	"github.com/apk471/go-boilerplate/internal/validation"
+	"github.com/ayush-amin/go-boilerplate/internal/server"
+	"github.com/ayush-amin/go-boilerplate/internal/service"
+	"github.com/ayush-amin/go-boilerplate/internal/validation"
 	"github.com/labstack/echo/v4"
 )
 
