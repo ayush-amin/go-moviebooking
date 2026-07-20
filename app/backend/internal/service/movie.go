@@ -1,6 +1,6 @@
 package service
 
-import "github.com/apk471/go-boilerplate/internal/errs"
+import "github.com/ayush-amin/go-boilerplate/internal/errs"
 
 type Movie struct {
 	ID          string `json:"id"`

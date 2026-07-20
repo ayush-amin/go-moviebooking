@@ -3,8 +3,8 @@ package handler
 import (
 	"net/http"
 
-	"github.com/apk471/go-boilerplate/internal/server"
-	"github.com/apk471/go-boilerplate/internal/service"
+	"github.com/ayush-amin/go-boilerplate/internal/server"
+	"github.com/ayush-amin/go-boilerplate/internal/service"
 	"github.com/labstack/echo/v4"
 )
 
